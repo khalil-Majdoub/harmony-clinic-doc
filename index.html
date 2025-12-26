@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Harmony Health Clinic – Premium Healthcare Experience</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#2563eb',
+            accent: '#10b981',
+            secondary: '#1e40af',
+            neutral: '#f8fafc',
+            dark: '#0f172a',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+
+  <style>
+    .hero-gradient {
+      background: linear-gradient(135deg, #1e40af 0%, #2563eb 50%, #3b82f6 100%);
+    }
+    .card-hover {
+      transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .card-hover:hover {
+      transform: translateY(-12px) scale(1.02);
+      box-shadow: 0 25px 50px -12px rgba(37, 99, 235, 0.3);
+    }
+    .btn-primary {
+      background: linear-gradient(to right, #10b981, #059669);
+      transition: all 0.3s ease;
+    }
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px rgba(16, 185, 129, 0.4);
+    }
+    .btn-outline {
+      border: 2px solid #2563eb;
+      color: #2563eb;
+      transition: all 0.3s ease;
+    }
+    .btn-outline:hover {
+      background: #2563eb;
+      color: white;
+      transform: translateY(-3px);
+    }
+    .nav-link {
+      position: relative;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      bottom: -6px;
+      left: 0;
+      background: #10b981;
+      transition: width 0.4s ease;
+    }
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      width: 100%;
+    }
+  </style>
+</head>
+<body class="bg-neutral-50 text-gray-800 antialiased">
+
+  <!-- Shared Navbar (included on all pages) -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-xl shadow-lg border-b border-gray-100">
+    <nav class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-2xl flex items-center justify-center text-white text-2xl font-bold shadow-md">
+          ⚕
+        </div>
+        <span class="text-2xl font-bold text-gray-900">Harmony Health</span>
+      </div>
+
+      <div class="hidden md:flex items-center gap-10">
+        <a href="index.html" class="nav-link text-gray-700 font-medium hover:text-primary active">Home</a>
+        <a href="about.html" class="nav-link text-gray-700 font-medium hover:text-primary">About</a>
+        <a href="services.html" class="nav-link text-gray-700 font-medium hover:text-primary">Services</a>
+        <a href="team.html" class="nav-link text-gray-700 font-medium hover:text-primary">Our Team</a>
+        <a href="contact.html" class="nav-link text-gray-700 font-medium hover:text-primary">Contact</a>
+      </div>
+
+      <button id="menu-toggle" class="md:hidden text-gray-700 focus:outline-none">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </nav>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 py-6 px-6">
+      <div class="flex flex-col gap-5">
+        <a href="index.html" class="nav-link text-lg font-medium text-gray-800">Home</a>
+        <a href="about.html" class="nav-link text-lg font-medium text-gray-800">About</a>
+        <a href="services.html" class="nav-link text-lg font-medium text-gray-800">Services</a>
+        <a href="team.html" class="nav-link text-lg font-medium text-gray-800">Our Team</a>
+        <a href="contact.html" class="nav-link text-lg font-medium text-gray-800">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Content will be different for each file -->
+  <!-- Replace the <body> content between header and footer with this -->
+
+    <main class="pt-24">
+    <!-- Hero -->
+    <section class="min-h-screen hero-gradient flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+        <div class="absolute -top-40 -right-40 w-96 h-96 bg-white rounded-full blur-3xl"></div>
+        <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-white rounded-full blur-3xl"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center relative z-10">
+        <div class="text-white">
+            <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
+            Your Health,<br>Our Passion
+            </h1>
+            <p class="text-xl md:text-2xl opacity-90 mb-10 max-w-lg">
+            Modern, compassionate healthcare delivered by experts who truly care.
+            </p>
+            <div class="flex flex-wrap gap-6">
+            <a href="contact.html" class="btn-primary text-white px-10 py-5 rounded-2xl font-semibold text-lg shadow-2xl">
+                Book Appointment
+            </a>
+            <a href="services.html" class="btn-outline bg-transparent px-10 py-5 rounded-2xl font-semibold text-lg">
+                Explore Services
+            </a>
+            </div>
+        </div>
+
+        <div class="hidden md:block">
+            <div class="bg-white/10 backdrop-blur-xl rounded-3xl p-10 shadow-2xl border border-white/20">
+            <div class="text-center">
+                <div class="text-9xl mb-6">👨‍⚕️</div>
+                <h3 class="text-3xl font-bold mb-4">Expert Care Team</h3>
+                <p class="text-lg opacity-90">Board-certified specialists with decades of combined experience</p>
+            </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Featured Services -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-5xl font-bold text-dark mb-6">Our Featured Services</h2>
+            <div class="w-24 h-1 bg-accent mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-10">
+            <!-- Repeat 3-4 service cards like in previous version -->
+            <div class="card-hover bg-neutral rounded-2xl p-10 shadow-lg">
+            <div class="w-24 h-24 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center mb-8 mx-auto text-white text-5xl">
+                🩺
+            </div>
+            <h3 class="text-2xl font-bold text-center mb-4">Primary Care</h3>
+            <p class="text-gray-600 text-center">
+                Comprehensive wellness exams and preventive care.
+            </p>
+            </div>
+            <!-- Add more... -->
+        </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-24 bg-neutral">
+        <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-5xl font-bold text-dark mb-6">Patient Reviews</h2>
+            <div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+        </div>
+        <!-- Add 3-4 testimonial cards like previous -->
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-24 hero-gradient text-white text-center">
+        <div class="max-w-4xl mx-auto px-6">
+        <h2 class="text-5xl font-bold mb-8">Ready to Feel Better?</h2>
+        <p class="text-2xl mb-12">Schedule your visit today</p>
+        <a href="contact.html" class="btn-primary px-16 py-6 rounded-2xl font-bold text-xl shadow-2xl inline-block">
+            Book Now
+        </a>
+        </div>
+    </section>
+    </main>
+  <!-- Footer (shared on all pages) -->
+  <footer class="bg-dark text-white py-20 mt-20">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12">
+      <div>
+        <div class="flex items-center gap-3 mb-6">
+          <div class="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-2xl flex items-center justify-center text-white text-2xl font-bold">
+            ⚕
+          </div>
+          <span class="text-2xl font-bold">Harmony Health</span>
+        </div>
+        <p class="opacity-80 mb-6">Compassionate care with modern medicine.</p>
+        <div class="flex gap-6">
+          <a href="#" class="text-2xl hover:text-accent transition-colors">📘</a>
+          <a href="#" class="text-2xl hover:text-accent transition-colors">🐦</a>
+          <a href="#" class="text-2xl hover:text-accent transition-colors">📷</a>
+          <a href="#" class="text-2xl hover:text-accent transition-colors">🔗</a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold mb-6">Quick Links</h3>
+        <ul class="space-y-4">
+          <li><a href="index.html" class="opacity-80 hover:text-accent transition-colors">Home</a></li>
+          <li><a href="about.html" class="opacity-80 hover:text-accent transition-colors">About</a></li>
+          <li><a href="services.html" class="opacity-80 hover:text-accent transition-colors">Services</a></li>
+          <li><a href="team.html" class="opacity-80 hover:text-accent transition-colors">Team</a></li>
+          <li><a href="contact.html" class="opacity-80 hover:text-accent transition-colors">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold mb-6">Contact</h3>
+        <ul class="space-y-4">
+          <li class="flex items-center gap-3"><span>📞</span><span class="opacity-80">(555) 123-4567</span></li>
+          <li class="flex items-center gap-3"><span>✉️</span><span class="opacity-80">info@harmonyhealthclinic.com</span></li>
+          <li class="flex items-center gap-3"><span>📍</span><span class="opacity-80">123 Wellness Blvd, Health City, HC 12345</span></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="text-xl font-bold mb-6">Hours</h3>
+        <ul class="space-y-3 opacity-80">
+          <li>Monday – Friday: 8:00 AM – 7:00 PM</li>
+          <li>Saturday: 9:00 AM – 4:00 PM</li>
+          <li>Sunday: Closed</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-16 pt-12 border-t border-gray-700 text-center text-sm opacity-70">
+      © 2025 Harmony Health Clinic. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('#mobile-menu a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+  </script>
+</body>
+</html>
